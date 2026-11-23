@@ -1,16 +1,16 @@
 {
     "device": "spectrum-esp32",
-    "version": "0.9.341",
-    "build": 441,
-    "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.341.bin",
-    "size": 1805248,
-    "sha256": "624ed855d6380b15d543822505e58dccbb22acdfd935728ae97f868d6ea5f6cd",
-    "notes": "Song mode: Preset tenuto apre la pagina song, preset concatenati con ripetizioni per ciclo o battute, 16 song salvate. MIDI Bluetooth in ingresso (System > midi). Pagina effetti con volume e direzioni del delay, shimmer. Encoder e LED del fader sulle pagine timbri. ESP32 e Daisy insieme",
+    "version": "0.9.355",
+    "build": 455,
+    "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.355.bin",
+    "size": 1803712,
+    "sha256": "69cbccbf4b11183c7c5bd31f986ffe1f405250e491d55e29bfbc86099d6436f0",
+    "notes": "Codice audio Daisy nella QSPI, wet/dry per timbro, master LFO, riverbero udibile da Size zero, linea SPI con controllo e recupero, inviluppi per banda spenti in SVF. Preset v64. ESP32 e Daisy insieme",
     "daisy": {
-        "version": "0.9.341",
-        "build": 441,
-        "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.341.bin",
-        "size": 128368,
-        "sha256": "bd00e602ae77c444ebbeaf82f166ed154defb1be599a2a3d579206746c3daf3e"
+        "version": "0.9.355",
+        "build": 455,
+        "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.355.bin",
+        "size": 132492,
+        "sha256": "b0fd30028a1d7e599ee4d751efc1e63e6d249953e109da41b1e275fb5bb77cc2"
     }
 }
