@@ -1,16 +1,16 @@
 {
     "device": "spectrum-esp32",
-    "version": "0.9.355",
-    "build": 455,
-    "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.355.bin",
-    "size": 1803712,
-    "sha256": "69cbccbf4b11183c7c5bd31f986ffe1f405250e491d55e29bfbc86099d6436f0",
-    "notes": "Codice audio Daisy nella QSPI, wet/dry per timbro, master LFO, riverbero udibile da Size zero, linea SPI con controllo e recupero, inviluppi per banda spenti in SVF. Preset v64. ESP32 e Daisy insieme",
+    "version": "0.9.357-usb29",
+    "build": 45729,
+    "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.357-usb29.bin",
+    "size": 1865008,
+    "sha256": "0f236bd559b01ab74224abdc7a3445fe86f07138390bbadc8e4ab1ae98216ad5",
+    "notes": "Sequencer a step con parameter lock, slide e pressione, permutation; tasto shift; audio USB master e MIDI dal computer sulla porta Daisy; host MIDI USB su J12; Sub fuori dai filtri e WAVE A SETUP; delay e riverbero in mandata; ESP32 piu reattivo. Preset v68: i preset salvati prima non si leggono. ESP32 e Daisy insieme",
     "daisy": {
-        "version": "0.9.355",
-        "build": 455,
-        "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.355.bin",
-        "size": 132492,
-        "sha256": "b0fd30028a1d7e599ee4d751efc1e63e6d249953e109da41b1e275fb5bb77cc2"
+        "version": "0.9.357-usb23",
+        "build": 45723,
+        "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.357-usb23.bin",
+        "size": 160148,
+        "sha256": "146e28508e683fb688800d33d53e569ad952fd29dd00e2589c92ac71801b7dc0"
     }
 }
