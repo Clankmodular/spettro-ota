@@ -1,16 +1,16 @@
 {
     "device": "spectrum-esp32",
-    "version": "0.9.357-usb38",
-    "build": 45738,
-    "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.357-usb38.bin",
-    "size": 1887792,
-    "sha256": "a1c0cbd8d78e871d4a1f3dd2b786263bc0254120e287e85f9982b8b898f5c531",
-    "notes": "Undo e redo con shift + ottava -/+ (popup di cosa torna); accensione in multi instrument; reti Wi-Fi ricordate; micro timing degli step; Sub senza componente continua; ESP32 piu reattivo. Le sequenze dei preset salvati prima della usb30 non si leggono. ESP32 e Daisy insieme",
+    "version": "0.9.357-usb53",
+    "build": 45753,
+    "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.357-usb53.bin",
+    "size": 1892576,
+    "sha256": "4354a424d9a5ba8d61bb107955205670c6d2e84ae2e766a930ae8d9aff2301bd",
+    "notes": "Select (shift) con i timbri e mute; nel sequencer rec = play, arp = undo (tenuto: lista), hold = copy; ratchet udibile; edit dello step con TIMING, POS su ALL e LOCKS in fondo; LENGTH in step, swing +0..+25%; pagina BPM con righe; encoder senza salti; feedback del delay piu graduale. ESP32 e Daisy insieme",
     "daisy": {
-        "version": "0.9.357-usb38",
-        "build": 45738,
-        "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.357-usb38.bin",
-        "size": 160340,
-        "sha256": "433cd8ec1c98bf9662324e3f8bc3fdc56eda8c1aff7a04f41513e76bafe30b31"
+        "version": "0.9.357-usb53",
+        "build": 45753,
+        "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.357-usb53.bin",
+        "size": 160252,
+        "sha256": "f369be81a3125561d907374982c4aea9af5539d9035a48de4fe5eaef5ba816aa"
     }
 }
