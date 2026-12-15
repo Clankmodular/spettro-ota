@@ -1,16 +1,16 @@
 {
-    "device": "spectrum-esp32",
-    "version": "0.9.357-usb73",
-    "build": 45773,
-    "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.357-usb73.bin",
-    "size": 1895360,
-    "sha256": "b8a008f4046ba914e4bc8202c64d36fe76576fe86957b92d09a4c1a1eaae4493",
-    "notes": "Sequenze con START/END; clear del seq per timbro; undo e redo (undo tenuto + ottava -/+); permutation da ogni pagina con select tenuto; Daisy in DFU da Setup; compressore e ratchet rimossi; luminosita dei LED in Setup; zoom della griglia con l'encoder; meno popup. Le sequenze dei preset salvati prima della usb67 non si leggono. ESP32 e Daisy insieme",
-    "daisy": {
-        "version": "0.9.357-usb73",
-        "build": 45773,
-        "url": "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.357-usb73.bin",
-        "size": 159548,
-        "sha256": "93648e6518fbfc9a13749d612d590e57bdcc9c6427a22d859f3c97603fcb507f"
-    }
+    "device":  "spectrum-esp32",
+    "version":  "0.9.357-usb97",
+    "build":  45797,
+    "url":  "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.357-usb97.bin",
+    "size":  1895296,
+    "sha256":  "c0c4a0586d8f89f02b38eee2b61e96bdbc4a40056388fa0e61be51da8f1f6185",
+    "notes":  "Sequencer a 128 step con START/END; 16 registrazioni delle manopole sui pad delle seq settings; shift momentaneo con i menu sulla fila bassa dei pad; durata FREE della ripresa, REC/OVERDUB; seq che si apre dopo una ripresa; ultimo accordo sugli step vuoti; LED delle root; pad ALL in multitimbral; pre delay del riverbero sul clock; delay senza volume e drive; spread a strum; random per stili; nuovo banco di fabbrica. Le sequenze dei preset salvati prima della usb67 non si leggono. ESP32 e Daisy insieme",
+    "daisy":  {
+                  "version":  "0.9.357-usb97",
+                  "build":  45797,
+                  "url":  "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.357-usb97.bin",
+                  "size":  158956,
+                  "sha256":  "7b5deb19fca8594c807772230a473c704f4797e8e4cd194c42158c27c66567e5"
+              }
 }
