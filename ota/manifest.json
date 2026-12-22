@@ -1,16 +1,16 @@
 {
     "device":  "spectrum-esp32",
-    "version":  "0.9.357-usb99",
-    "build":  45799,
-    "url":  "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.357-usb99.bin",
-    "size":  1899104,
-    "sha256":  "b516f41dc1abd5488eae47990f3e303c9340ea29d099e286ad0b316a13caf34a",
-    "notes":  "Pagina delle registrazioni delle manopole nelle seq settings (curva, SPEED, QUANTIZE a gradini); arpeggio in Hold registrato subito dal rec, Hold spento a fine ripresa. ESP32 e Daisy insieme",
+    "version":  "0.9.357-usb123",
+    "build":  457123,
+    "url":  "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-v0.9.357-usb123.bin",
+    "size":  2026752,
+    "sha256":  "e86cd24a83a9fbd1a0ca4d1954c1e3d7ae4eb00bf5a5868f7c7740bfe870dbab",
+    "notes":  "Canale Z di nuovo (X Y Z V), copy sul tasto Preset e paste con shift + Preset, tracce sulla fila alta con shift e tasto mute, MIDI di X e Y al computer dalla porta USB della Daisy, Bluetooth tolto, pannello piu reattivo, Tune 420-460 Hz. Shift sul tasto fisico. ESP32 e Daisy insieme",
     "daisy":  {
-                  "version":  "0.9.357-usb99",
-                  "build":  45799,
-                  "url":  "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.357-usb99.bin",
-                  "size":  158956,
-                  "sha256":  "647dff01faa6d51bd4f7b02aed9c48a28e91a26c1f973633710adbf20905fe16"
+                  "version":  "0.9.357-usb123",
+                  "build":  457123,
+                  "url":  "https://raw.githubusercontent.com/Clankmodular/spettro-ota/main/ota/firmware/spectrum-daisy-v0.9.357-usb123.bin",
+                  "size":  159556,
+                  "sha256":  "c4ba56a2266aa6a739d7dbd72ffc17c66507a6fee43f6738185368f65598a56c"
               }
 }
